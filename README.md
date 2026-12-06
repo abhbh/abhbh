@@ -18,7 +18,9 @@
 
 ### My public keys
 
-Get my public Minisign, age, OpenSSH and GPG keys [here](https://github.com/abhbh/keys).
+Minisign: `U0wmW+Subyl+g0sMoWL9AhRQNahuFtfTj84Zl4Ch61wXkiOVk3EhBy9F`
+
+Get all my public Minisign, age, OpenSSH and GPG keys [here](https://github.com/abhbh/keys).
 
 <!--
 Here are some ideas to get you started:
